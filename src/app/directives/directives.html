@@ -1,0 +1,40 @@
+<main class="page">
+  <h1>Directives</h1>
+
+  <section class="card">
+    <h2>&#64;if and &#64;for</h2>
+    <button (click)="toggleProjects()">Show/Hide Projects</button>
+    @if (showProjects) {
+      <ul>
+        @for (project of projects; track project.name) {
+          <li>{{ project.name }} - {{ project.tech }}</li>
+        } @empty {
+          <li>No projects yet.</li>
+        }
+      </ul>
+    }
+  </section>
+
+  <section class="card">
+    <h2>&#64;switch</h2>
+    <select [(ngModel)]="level">
+      <option value="Beginner">Beginner</option>
+      <option value="Intermediate">Intermediate</option>
+      <option value="Advanced">Advanced</option>
+    </select>
+    @switch (level) {
+      @case ('Beginner') {
+        <p><span class="badge">Beginner</span> I am learning the basics.</p>
+      }
+      @case ('Intermediate') {
+        <p><span class="badge">Intermediate</span> I can build simple pages.</p>
+      }
+      @case ('Advanced') {
+        <p><span class="badge">Advanced</span> I can build full applications.</p>
+      }
+      @default {
+        <p>Select a level.</p>
+      }
+    }
+  </section>
+</main>

@@ -1,0 +1,12 @@
+.page {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 0 20px;
+  text-align: center;
+  color: #354332;
+}
+
+h1 {
+  font-size: 4rem;
+  margin: 0;
+}

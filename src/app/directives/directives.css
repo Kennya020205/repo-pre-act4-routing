@@ -1,0 +1,42 @@
+.page {
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 0 20px;
+  color: #354332;
+}
+
+.card {
+  margin: 20px 0;
+  padding: 18px 22px;
+  background: #f8faf5;
+  border-left: 5px solid #496344;
+  border-radius: 10px;
+}
+
+button {
+  padding: 8px 14px;
+  margin-right: 6px;
+  color: #ffffff;
+  background: #496344;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.highlight {
+  padding: 6px 10px;
+  background: #fff3a8;
+  border-radius: 6px;
+}
+select {
+  padding: 8px;
+  border: 1px solid #c5d5c0;
+  border-radius: 6px;
+}
+
+.badge {
+  padding: 4px 10px;
+  color: #ffffff;
+  background: #496344;
+  border-radius: 12px;
+}

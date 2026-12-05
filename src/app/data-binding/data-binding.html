@@ -1,0 +1,24 @@
+<main class="page">
+  <h1>{{ pageTitle }}</h1>
+
+  <section class="card">
+    <h2>Interpolation and Property Binding</h2>
+    <p>Skill: {{ skillName }}</p>
+    <p>Level: {{ level }}%</p>
+    <progress [value]="level" max="100"></progress>
+  </section>
+
+  <section class="card">
+    <h2>Event Binding</h2>
+    <button (click)="decrease()">Decrease</button>
+    <button (click)="increase()">Increase</button>
+    <p>Current level: {{ level }}%</p>
+  </section>
+
+  <section class="card">
+    <h2>Two-Way Binding</h2>
+    <input type="text" [(ngModel)]="name" placeholder="Your name" />
+    <input type="text" [(ngModel)]="message" placeholder="Your message" />
+    <p>Live preview: {{ name }} says {{ message }}</p>
+  </section>
+</main>
