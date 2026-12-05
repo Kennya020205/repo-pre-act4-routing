@@ -1,0 +1,15 @@
+
+<section class="skills-section">
+  <h2 class="section-title">Key Skills</h2>
+
+  <ul class="skills-list">
+    @for (skill of skills(); track skill) {
+      <li>
+        <button (click)="skillSelected.emit(skill)">
+          <span>{{ skill }}</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </button>
+      </li>
+    }
+  </ul>
+</section>

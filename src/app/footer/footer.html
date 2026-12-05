@@ -1,0 +1,33 @@
+
+<footer class="footer-section">
+  <h2 class="section-title">Technical Proficiencies</h2>
+
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>Category</th>
+          <th>Level</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        @for (item of proficiencies(); track item.category) {
+          <tr>
+            <td>
+              <strong>{{ item.category }}</strong>
+              <p class="description">{{ item.description }}</p>
+            </td>
+            <td>
+              <span class="level-badge">{{ item.level }}</span>
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+
+  <p class="copyright">
+    © 2026 Kendrick Neil Y. Aguarin | My Angular CV
+  </p>
+</footer>
